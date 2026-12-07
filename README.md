@@ -2,7 +2,7 @@
 
 ![Workflow Status](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/actions/workflows/ip-aggregation.yml/badge.svg)
 ![Countries](https://img.shields.io/badge/Countries-82-278EF5)
-![Total IPs Blocked](https://img.shields.io/badge/Blocked_IPs-1017287-2D56A8)
+![Total IPs Blocked](https://img.shields.io/badge/Blocked_IPs-1013458-2D56A8)
           
 ![Issues](https://img.shields.io/github/issues/MarcusHoltz/ipblocklist-geofiltered-aggregator)
 ![Last Commit](https://img.shields.io/github/last-commit/MarcusHoltz/ipblocklist-geofiltered-aggregator)
@@ -27,128 +27,128 @@ Automated IP blocklist aggregation with multi-country geographical filtering
 
 ## 📊 Latest Statistics
 
-**Last Updated:** 2026-12-06 22:01:43 UTC
+**Last Updated:** 2026-12-07 11:50:37 UTC
 
 ## 📈 Country Distribution
 
 ```mermaid
 pie showData title IP Blocklist Distribution by Country
-"United States" : 25.4
+"United States" : 25.2
 "Germany" : 3.7
-"India" : 3.1
+"India" : 3.3
 "Singapore" : 3.0
 "France" : 2.2
-"The Netherlands" : 2.2
-"United Kingdom" : 2.2
+"The Netherlands" : 2.1
+"United Kingdom" : 2.1
 "Ukraine" : 2.1
 "Belgium" : 1.9
 "Canada" : 1.7
-"Indonesia" : 1.4
+"Indonesia" : 1.5
 "Mexico" : 1.4
+"Vietnam" : 1.1
 "Japan" : 1.1
 "South Korea" : 1.1
-"Vietnam" : 1.1
-"Poland" : 1.0
 "Hong Kong" : 1.0
 "Italy" : 1.0
-"Taiwan" : 0.9
+"Poland" : 1.0
+"Taiwan" : 1.0
 "Other/Unfiltered" : 42.4
 ```
 
 ## Overall Summary
 
-- **Total Input IPs:** 1,017,287
+- **Total Input IPs:** 1,013,458
 - **Countries Processed:** 82
-- **Combined Unique IPs:** 699,007
+- **Combined Unique IPs:** 696,826
 - **Combined Output File:** `aggregated-multi-82countries-combined.txt`
-- **Overall Filter Rate:** 68.71%
+- **Overall Filter Rate:** 68.76%
 
 ## Per-Country Results
 
 | Country | Code | Networks Found | Networks Optimized | IPs Matched | Filter Rate | Output File |
 |---------|------|----------------|--------------------|-----------|-----------|-----------|
-| Albania | AL | 399 | 399 | 1,124 | 0.11% | `aggregated-al-only.txt` |
-| Armenia | AM | 395 | 395 | 1,989 | 0.20% | `aggregated-am-only.txt` |
-| Austria | AT | 4,569 | 4,568 | 926 | 0.09% | `aggregated-at-only.txt` |
-| Australia | AU | 11,835 | 11,804 | 7,288 | 0.72% | `aggregated-au-only.txt` |
-| Azerbaijan | AZ | 423 | 423 | 2,232 | 0.22% | `aggregated-az-only.txt` |
-| Barbados | BB | 205 | 205 | 188 | 0.02% | `aggregated-bb-only.txt` |
-| Belgium | BE | 5,813 | 5,813 | 19,333 | 1.90% | `aggregated-be-only.txt` |
-| Bulgaria | BG | 2,410 | 2,406 | 1,763 | 0.17% | `aggregated-bg-only.txt` |
-| Bermuda | BM | 350 | 350 | 27 | 0.00% | `aggregated-bm-only.txt` |
-| Brunei | BN | 129 | 129 | 68 | 0.01% | `aggregated-bn-only.txt` |
-| Belarus | BY | 412 | 412 | 895 | 0.09% | `aggregated-by-only.txt` |
-| Canada | CA | 17,989 | 17,896 | 17,444 | 1.71% | `aggregated-ca-only.txt` |
-| Switzerland | CH | 6,708 | 6,595 | 2,957 | 0.29% | `aggregated-ch-only.txt` |
-| Cameroon | CM | 194 | 194 | 238 | 0.02% | `aggregated-cm-only.txt` |
-| Cyprus | CY | 902 | 902 | 397 | 0.04% | `aggregated-cy-only.txt` |
-| Czechia | CZ | 3,797 | 3,795 | 1,618 | 0.16% | `aggregated-cz-only.txt` |
-| Germany | DE | 30,922 | 30,846 | 38,142 | 3.75% | `aggregated-de-only.txt` |
-| Denmark | DK | 4,016 | 4,011 | 805 | 0.08% | `aggregated-dk-only.txt` |
-| Estonia | EE | 1,161 | 1,161 | 422 | 0.04% | `aggregated-ee-only.txt` |
-| Egypt | EG | 821 | 821 | 2,358 | 0.23% | `aggregated-eg-only.txt` |
-| Spain | ES | 11,724 | 11,724 | 8,925 | 0.88% | `aggregated-es-only.txt` |
-| Finland | FI | 3,574 | 3,568 | 3,358 | 0.33% | `aggregated-fi-only.txt` |
-| France | FR | 33,556 | 33,537 | 22,448 | 2.21% | `aggregated-fr-only.txt` |
-| United Kingdom | GB | 36,302 | 36,227 | 21,979 | 2.16% | `aggregated-gb-only.txt` |
-| Georgia | GE | 501 | 501 | 849 | 0.08% | `aggregated-ge-only.txt` |
-| Ghana | GH | 373 | 373 | 446 | 0.04% | `aggregated-gh-only.txt` |
+| Albania | AL | 399 | 399 | 1,123 | 0.11% | `aggregated-al-only.txt` |
+| Armenia | AM | 395 | 395 | 1,771 | 0.17% | `aggregated-am-only.txt` |
+| Austria | AT | 4,569 | 4,568 | 919 | 0.09% | `aggregated-at-only.txt` |
+| Australia | AU | 11,835 | 11,804 | 7,325 | 0.72% | `aggregated-au-only.txt` |
+| Azerbaijan | AZ | 423 | 423 | 2,235 | 0.22% | `aggregated-az-only.txt` |
+| Barbados | BB | 205 | 205 | 189 | 0.02% | `aggregated-bb-only.txt` |
+| Belgium | BE | 5,813 | 5,813 | 19,528 | 1.93% | `aggregated-be-only.txt` |
+| Bulgaria | BG | 2,410 | 2,406 | 1,750 | 0.17% | `aggregated-bg-only.txt` |
+| Bermuda | BM | 350 | 350 | 26 | 0.00% | `aggregated-bm-only.txt` |
+| Brunei | BN | 129 | 129 | 65 | 0.01% | `aggregated-bn-only.txt` |
+| Belarus | BY | 412 | 412 | 896 | 0.09% | `aggregated-by-only.txt` |
+| Canada | CA | 17,989 | 17,896 | 17,287 | 1.71% | `aggregated-ca-only.txt` |
+| Switzerland | CH | 6,708 | 6,595 | 2,960 | 0.29% | `aggregated-ch-only.txt` |
+| Cameroon | CM | 194 | 194 | 244 | 0.02% | `aggregated-cm-only.txt` |
+| Cyprus | CY | 902 | 902 | 393 | 0.04% | `aggregated-cy-only.txt` |
+| Czechia | CZ | 3,797 | 3,795 | 1,616 | 0.16% | `aggregated-cz-only.txt` |
+| Germany | DE | 30,922 | 30,846 | 37,243 | 3.67% | `aggregated-de-only.txt` |
+| Denmark | DK | 4,016 | 4,011 | 754 | 0.07% | `aggregated-dk-only.txt` |
+| Estonia | EE | 1,161 | 1,161 | 421 | 0.04% | `aggregated-ee-only.txt` |
+| Egypt | EG | 821 | 821 | 2,372 | 0.23% | `aggregated-eg-only.txt` |
+| Spain | ES | 11,724 | 11,724 | 8,651 | 0.85% | `aggregated-es-only.txt` |
+| Finland | FI | 3,574 | 3,568 | 3,310 | 0.33% | `aggregated-fi-only.txt` |
+| France | FR | 33,556 | 33,537 | 21,931 | 2.16% | `aggregated-fr-only.txt` |
+| United Kingdom | GB | 36,302 | 36,227 | 21,677 | 2.14% | `aggregated-gb-only.txt` |
+| Georgia | GE | 501 | 501 | 851 | 0.08% | `aggregated-ge-only.txt` |
+| Ghana | GH | 373 | 373 | 461 | 0.05% | `aggregated-gh-only.txt` |
 | Gibraltar | GI | 167 | 167 | 1 | 0.00% | `aggregated-gi-only.txt` |
-| Greece | GR | 1,576 | 1,573 | 818 | 0.08% | `aggregated-gr-only.txt` |
-| Hong Kong | HK | 11,390 | 11,383 | 10,297 | 1.01% | `aggregated-hk-only.txt` |
-| Croatia | HR | 844 | 844 | 402 | 0.04% | `aggregated-hr-only.txt` |
-| Hungary | HU | 1,860 | 1,859 | 1,078 | 0.11% | `aggregated-hu-only.txt` |
-| Indonesia | ID | 6,892 | 6,891 | 14,747 | 1.45% | `aggregated-id-only.txt` |
-| Ireland | IE | 5,112 | 5,111 | 4,096 | 0.40% | `aggregated-ie-only.txt` |
-| Israel | IL | 2,517 | 2,516 | 4,484 | 0.44% | `aggregated-il-only.txt` |
-| India | IN | 13,972 | 13,961 | 31,602 | 3.11% | `aggregated-in-only.txt` |
+| Greece | GR | 1,576 | 1,573 | 816 | 0.08% | `aggregated-gr-only.txt` |
+| Hong Kong | HK | 11,390 | 11,383 | 10,444 | 1.03% | `aggregated-hk-only.txt` |
+| Croatia | HR | 844 | 844 | 409 | 0.04% | `aggregated-hr-only.txt` |
+| Hungary | HU | 1,860 | 1,859 | 1,060 | 0.10% | `aggregated-hu-only.txt` |
+| Indonesia | ID | 6,892 | 6,891 | 15,598 | 1.54% | `aggregated-id-only.txt` |
+| Ireland | IE | 5,112 | 5,111 | 3,839 | 0.38% | `aggregated-ie-only.txt` |
+| Israel | IL | 2,517 | 2,516 | 4,072 | 0.40% | `aggregated-il-only.txt` |
+| India | IN | 13,972 | 13,961 | 33,725 | 3.33% | `aggregated-in-only.txt` |
 | Iceland | IS | 400 | 400 | 172 | 0.02% | `aggregated-is-only.txt` |
-| Italy | IT | 10,045 | 10,017 | 10,288 | 1.01% | `aggregated-it-only.txt` |
-| Japan | JP | 12,686 | 12,623 | 11,426 | 1.12% | `aggregated-jp-only.txt` |
-| Kenya | KE | 941 | 941 | 3,054 | 0.30% | `aggregated-ke-only.txt` |
+| Italy | IT | 10,045 | 10,017 | 10,153 | 1.00% | `aggregated-it-only.txt` |
+| Japan | JP | 12,686 | 12,623 | 11,278 | 1.11% | `aggregated-jp-only.txt` |
+| Kenya | KE | 941 | 941 | 3,257 | 0.32% | `aggregated-ke-only.txt` |
 | Kyrgyzstan | KG | 268 | 268 | 518 | 0.05% | `aggregated-kg-only.txt` |
-| South Korea | KR | 4,138 | 4,128 | 11,135 | 1.09% | `aggregated-kr-only.txt` |
-| Kuwait | KW | 475 | 475 | 363 | 0.04% | `aggregated-kw-only.txt` |
+| South Korea | KR | 4,138 | 4,128 | 11,127 | 1.10% | `aggregated-kr-only.txt` |
+| Kuwait | KW | 475 | 475 | 362 | 0.04% | `aggregated-kw-only.txt` |
 | Cayman Islands | KY | 162 | 162 | 17 | 0.00% | `aggregated-ky-only.txt` |
-| Kazakhstan | KZ | 1,354 | 1,353 | 2,419 | 0.24% | `aggregated-kz-only.txt` |
-| Laos | LA | 165 | 165 | 190 | 0.02% | `aggregated-la-only.txt` |
-| Liechtenstein | LI | 384 | 384 | 34 | 0.00% | `aggregated-li-only.txt` |
-| Lithuania | LT | 1,587 | 1,583 | 851 | 0.08% | `aggregated-lt-only.txt` |
-| Luxembourg | LU | 1,567 | 1,567 | 256 | 0.03% | `aggregated-lu-only.txt` |
-| Latvia | LV | 1,260 | 1,260 | 814 | 0.08% | `aggregated-lv-only.txt` |
-| Moldova | MD | 818 | 817 | 1,116 | 0.11% | `aggregated-md-only.txt` |
-| Macao | MO | 122 | 122 | 133 | 0.01% | `aggregated-mo-only.txt` |
-| Malta | MT | 318 | 318 | 306 | 0.03% | `aggregated-mt-only.txt` |
-| Mexico | MX | 4,530 | 4,530 | 14,251 | 1.40% | `aggregated-mx-only.txt` |
-| Malaysia | MY | 2,731 | 2,731 | 5,976 | 0.59% | `aggregated-my-only.txt` |
-| Nigeria | NG | 1,201 | 1,201 | 1,226 | 0.12% | `aggregated-ng-only.txt` |
-| The Netherlands | NL | 19,482 | 19,428 | 22,315 | 2.19% | `aggregated-nl-only.txt` |
-| Norway | NO | 3,309 | 3,308 | 840 | 0.08% | `aggregated-no-only.txt` |
-| Nepal | NP | 474 | 474 | 1,826 | 0.18% | `aggregated-np-only.txt` |
-| New Zealand | NZ | 2,340 | 2,329 | 541 | 0.05% | `aggregated-nz-only.txt` |
-| Philippines | PH | 2,264 | 2,263 | 4,732 | 0.47% | `aggregated-ph-only.txt` |
-| Poland | PL | 8,583 | 8,557 | 10,317 | 1.01% | `aggregated-pl-only.txt` |
-| Portugal | PT | 2,088 | 2,086 | 2,869 | 0.28% | `aggregated-pt-only.txt` |
-| Qatar | QA | 500 | 500 | 1,277 | 0.13% | `aggregated-qa-only.txt` |
-| Romania | RO | 4,222 | 4,216 | 2,092 | 0.21% | `aggregated-ro-only.txt` |
+| Kazakhstan | KZ | 1,354 | 1,353 | 2,394 | 0.24% | `aggregated-kz-only.txt` |
+| Laos | LA | 165 | 165 | 223 | 0.02% | `aggregated-la-only.txt` |
+| Liechtenstein | LI | 384 | 384 | 32 | 0.00% | `aggregated-li-only.txt` |
+| Lithuania | LT | 1,587 | 1,583 | 840 | 0.08% | `aggregated-lt-only.txt` |
+| Luxembourg | LU | 1,567 | 1,567 | 255 | 0.03% | `aggregated-lu-only.txt` |
+| Latvia | LV | 1,260 | 1,260 | 816 | 0.08% | `aggregated-lv-only.txt` |
+| Moldova | MD | 818 | 817 | 1,107 | 0.11% | `aggregated-md-only.txt` |
+| Macao | MO | 122 | 122 | 134 | 0.01% | `aggregated-mo-only.txt` |
+| Malta | MT | 318 | 318 | 300 | 0.03% | `aggregated-mt-only.txt` |
+| Mexico | MX | 4,530 | 4,530 | 14,218 | 1.40% | `aggregated-mx-only.txt` |
+| Malaysia | MY | 2,731 | 2,731 | 5,978 | 0.59% | `aggregated-my-only.txt` |
+| Nigeria | NG | 1,201 | 1,201 | 1,371 | 0.14% | `aggregated-ng-only.txt` |
+| The Netherlands | NL | 19,482 | 19,428 | 21,757 | 2.15% | `aggregated-nl-only.txt` |
+| Norway | NO | 3,309 | 3,308 | 793 | 0.08% | `aggregated-no-only.txt` |
+| Nepal | NP | 474 | 474 | 1,880 | 0.19% | `aggregated-np-only.txt` |
+| New Zealand | NZ | 2,340 | 2,329 | 554 | 0.05% | `aggregated-nz-only.txt` |
+| Philippines | PH | 2,264 | 2,263 | 4,789 | 0.47% | `aggregated-ph-only.txt` |
+| Poland | PL | 8,583 | 8,557 | 10,126 | 1.00% | `aggregated-pl-only.txt` |
+| Portugal | PT | 2,088 | 2,086 | 2,863 | 0.28% | `aggregated-pt-only.txt` |
+| Qatar | QA | 500 | 500 | 1,260 | 0.12% | `aggregated-qa-only.txt` |
+| Romania | RO | 4,222 | 4,216 | 1,947 | 0.19% | `aggregated-ro-only.txt` |
 | Serbia | RS | 1,030 | 1,030 | 1,010 | 0.10% | `aggregated-rs-only.txt` |
-| Saudi Arabia | SA | 1,852 | 1,852 | 2,786 | 0.27% | `aggregated-sa-only.txt` |
-| Sweden | SE | 10,708 | 10,691 | 4,680 | 0.46% | `aggregated-se-only.txt` |
-| Singapore | SG | 9,942 | 9,935 | 30,319 | 2.98% | `aggregated-sg-only.txt` |
-| Slovenia | SI | 1,098 | 1,096 | 226 | 0.02% | `aggregated-si-only.txt` |
-| Slovakia | SK | 1,210 | 1,209 | 500 | 0.05% | `aggregated-sk-only.txt` |
-| Thailand | TH | 2,129 | 2,129 | 4,859 | 0.48% | `aggregated-th-only.txt` |
+| Saudi Arabia | SA | 1,852 | 1,852 | 2,707 | 0.27% | `aggregated-sa-only.txt` |
+| Sweden | SE | 10,708 | 10,691 | 4,674 | 0.46% | `aggregated-se-only.txt` |
+| Singapore | SG | 9,942 | 9,935 | 30,013 | 2.96% | `aggregated-sg-only.txt` |
+| Slovenia | SI | 1,098 | 1,096 | 224 | 0.02% | `aggregated-si-only.txt` |
+| Slovakia | SK | 1,210 | 1,209 | 499 | 0.05% | `aggregated-sk-only.txt` |
+| Thailand | TH | 2,129 | 2,129 | 4,999 | 0.49% | `aggregated-th-only.txt` |
 | Tajikistan | TJ | 163 | 163 | 236 | 0.02% | `aggregated-tj-only.txt` |
-| Türkiye | TR | 3,664 | 3,646 | 8,840 | 0.87% | `aggregated-tr-only.txt` |
-| Taiwan | TW | 2,565 | 2,565 | 9,300 | 0.91% | `aggregated-tw-only.txt` |
-| Ukraine | UA | 5,461 | 5,419 | 21,181 | 2.08% | `aggregated-ua-only.txt` |
-| Uganda | UG | 255 | 255 | 363 | 0.04% | `aggregated-ug-only.txt` |
-| United States | US | 133,641 | 131,846 | 258,526 | 25.41% | `aggregated-us-only.txt` |
+| Türkiye | TR | 3,664 | 3,646 | 8,570 | 0.85% | `aggregated-tr-only.txt` |
+| Taiwan | TW | 2,565 | 2,565 | 9,704 | 0.96% | `aggregated-tw-only.txt` |
+| Ukraine | UA | 5,461 | 5,419 | 20,984 | 2.07% | `aggregated-ua-only.txt` |
+| Uganda | UG | 255 | 255 | 373 | 0.04% | `aggregated-ug-only.txt` |
+| United States | US | 133,641 | 131,846 | 255,309 | 25.19% | `aggregated-us-only.txt` |
 | British Virgin Islands | VG | 323 | 323 | 42 | 0.00% | `aggregated-vg-only.txt` |
-| Vietnam | VN | 2,302 | 2,302 | 10,968 | 1.08% | `aggregated-vn-only.txt` |
-| South Africa | ZA | 4,036 | 4,024 | 7,527 | 0.74% | `aggregated-za-only.txt` |
-| Zambia | ZM | 199 | 199 | 222 | 0.02% | `aggregated-zm-only.txt` |
-| Zimbabwe | ZW | 224 | 224 | 324 | 0.03% | `aggregated-zw-only.txt` |
+| Vietnam | VN | 2,302 | 2,302 | 11,401 | 1.12% | `aggregated-vn-only.txt` |
+| South Africa | ZA | 4,036 | 4,024 | 9,037 | 0.89% | `aggregated-za-only.txt` |
+| Zambia | ZM | 199 | 199 | 233 | 0.02% | `aggregated-zm-only.txt` |
+| Zimbabwe | ZW | 224 | 224 | 328 | 0.03% | `aggregated-zw-only.txt` |
 
 ## IP Sources
 
@@ -173,94 +173,94 @@ pie showData title IP Blocklist Distribution by Country
 
 Every file is on the [blocklists release](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/tag/blocklists), replaced on every run.
 
-- **[`aggregated.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated.txt)** - 1,017,287 total aggregated IPs from all sources
-- **[`aggregated-al-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-al-only.txt)** - 1,124 IPs from AL
-- **[`aggregated-am-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-am-only.txt)** - 1,989 IPs from AM
-- **[`aggregated-at-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-at-only.txt)** - 926 IPs from AT
-- **[`aggregated-au-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-au-only.txt)** - 7,288 IPs from AU
-- **[`aggregated-az-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-az-only.txt)** - 2,232 IPs from AZ
-- **[`aggregated-bb-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-bb-only.txt)** - 188 IPs from BB
-- **[`aggregated-be-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-be-only.txt)** - 19,333 IPs from BE
-- **[`aggregated-bg-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-bg-only.txt)** - 1,763 IPs from BG
-- **[`aggregated-bm-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-bm-only.txt)** - 27 IPs from BM
-- **[`aggregated-bn-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-bn-only.txt)** - 68 IPs from BN
-- **[`aggregated-by-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-by-only.txt)** - 895 IPs from BY
-- **[`aggregated-ca-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ca-only.txt)** - 17,444 IPs from CA
-- **[`aggregated-ch-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ch-only.txt)** - 2,957 IPs from CH
-- **[`aggregated-cm-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-cm-only.txt)** - 238 IPs from CM
-- **[`aggregated-cy-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-cy-only.txt)** - 397 IPs from CY
-- **[`aggregated-cz-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-cz-only.txt)** - 1,618 IPs from CZ
-- **[`aggregated-de-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-de-only.txt)** - 38,142 IPs from DE
-- **[`aggregated-dk-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-dk-only.txt)** - 805 IPs from DK
-- **[`aggregated-ee-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ee-only.txt)** - 422 IPs from EE
-- **[`aggregated-eg-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-eg-only.txt)** - 2,358 IPs from EG
-- **[`aggregated-es-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-es-only.txt)** - 8,925 IPs from ES
-- **[`aggregated-fi-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-fi-only.txt)** - 3,358 IPs from FI
-- **[`aggregated-fr-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-fr-only.txt)** - 22,448 IPs from FR
-- **[`aggregated-gb-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-gb-only.txt)** - 21,979 IPs from GB
-- **[`aggregated-ge-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ge-only.txt)** - 849 IPs from GE
-- **[`aggregated-gh-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-gh-only.txt)** - 446 IPs from GH
+- **[`aggregated.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated.txt)** - 1,013,458 total aggregated IPs from all sources
+- **[`aggregated-al-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-al-only.txt)** - 1,123 IPs from AL
+- **[`aggregated-am-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-am-only.txt)** - 1,771 IPs from AM
+- **[`aggregated-at-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-at-only.txt)** - 919 IPs from AT
+- **[`aggregated-au-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-au-only.txt)** - 7,325 IPs from AU
+- **[`aggregated-az-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-az-only.txt)** - 2,235 IPs from AZ
+- **[`aggregated-bb-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-bb-only.txt)** - 189 IPs from BB
+- **[`aggregated-be-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-be-only.txt)** - 19,528 IPs from BE
+- **[`aggregated-bg-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-bg-only.txt)** - 1,750 IPs from BG
+- **[`aggregated-bm-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-bm-only.txt)** - 26 IPs from BM
+- **[`aggregated-bn-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-bn-only.txt)** - 65 IPs from BN
+- **[`aggregated-by-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-by-only.txt)** - 896 IPs from BY
+- **[`aggregated-ca-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ca-only.txt)** - 17,287 IPs from CA
+- **[`aggregated-ch-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ch-only.txt)** - 2,960 IPs from CH
+- **[`aggregated-cm-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-cm-only.txt)** - 244 IPs from CM
+- **[`aggregated-cy-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-cy-only.txt)** - 393 IPs from CY
+- **[`aggregated-cz-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-cz-only.txt)** - 1,616 IPs from CZ
+- **[`aggregated-de-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-de-only.txt)** - 37,243 IPs from DE
+- **[`aggregated-dk-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-dk-only.txt)** - 754 IPs from DK
+- **[`aggregated-ee-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ee-only.txt)** - 421 IPs from EE
+- **[`aggregated-eg-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-eg-only.txt)** - 2,372 IPs from EG
+- **[`aggregated-es-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-es-only.txt)** - 8,651 IPs from ES
+- **[`aggregated-fi-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-fi-only.txt)** - 3,310 IPs from FI
+- **[`aggregated-fr-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-fr-only.txt)** - 21,931 IPs from FR
+- **[`aggregated-gb-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-gb-only.txt)** - 21,677 IPs from GB
+- **[`aggregated-ge-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ge-only.txt)** - 851 IPs from GE
+- **[`aggregated-gh-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-gh-only.txt)** - 461 IPs from GH
 - **[`aggregated-gi-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-gi-only.txt)** - 1 IPs from GI
-- **[`aggregated-gr-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-gr-only.txt)** - 818 IPs from GR
-- **[`aggregated-hk-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-hk-only.txt)** - 10,297 IPs from HK
-- **[`aggregated-hr-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-hr-only.txt)** - 402 IPs from HR
-- **[`aggregated-hu-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-hu-only.txt)** - 1,078 IPs from HU
-- **[`aggregated-id-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-id-only.txt)** - 14,747 IPs from ID
-- **[`aggregated-ie-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ie-only.txt)** - 4,096 IPs from IE
-- **[`aggregated-il-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-il-only.txt)** - 4,484 IPs from IL
-- **[`aggregated-in-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-in-only.txt)** - 31,602 IPs from IN
+- **[`aggregated-gr-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-gr-only.txt)** - 816 IPs from GR
+- **[`aggregated-hk-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-hk-only.txt)** - 10,444 IPs from HK
+- **[`aggregated-hr-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-hr-only.txt)** - 409 IPs from HR
+- **[`aggregated-hu-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-hu-only.txt)** - 1,060 IPs from HU
+- **[`aggregated-id-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-id-only.txt)** - 15,598 IPs from ID
+- **[`aggregated-ie-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ie-only.txt)** - 3,839 IPs from IE
+- **[`aggregated-il-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-il-only.txt)** - 4,072 IPs from IL
+- **[`aggregated-in-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-in-only.txt)** - 33,725 IPs from IN
 - **[`aggregated-is-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-is-only.txt)** - 172 IPs from IS
-- **[`aggregated-it-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-it-only.txt)** - 10,288 IPs from IT
-- **[`aggregated-jp-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-jp-only.txt)** - 11,426 IPs from JP
-- **[`aggregated-ke-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ke-only.txt)** - 3,054 IPs from KE
+- **[`aggregated-it-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-it-only.txt)** - 10,153 IPs from IT
+- **[`aggregated-jp-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-jp-only.txt)** - 11,278 IPs from JP
+- **[`aggregated-ke-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ke-only.txt)** - 3,257 IPs from KE
 - **[`aggregated-kg-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-kg-only.txt)** - 518 IPs from KG
-- **[`aggregated-kr-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-kr-only.txt)** - 11,135 IPs from KR
-- **[`aggregated-kw-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-kw-only.txt)** - 363 IPs from KW
+- **[`aggregated-kr-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-kr-only.txt)** - 11,127 IPs from KR
+- **[`aggregated-kw-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-kw-only.txt)** - 362 IPs from KW
 - **[`aggregated-ky-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ky-only.txt)** - 17 IPs from KY
-- **[`aggregated-kz-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-kz-only.txt)** - 2,419 IPs from KZ
-- **[`aggregated-la-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-la-only.txt)** - 190 IPs from LA
-- **[`aggregated-li-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-li-only.txt)** - 34 IPs from LI
-- **[`aggregated-lt-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-lt-only.txt)** - 851 IPs from LT
-- **[`aggregated-lu-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-lu-only.txt)** - 256 IPs from LU
-- **[`aggregated-lv-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-lv-only.txt)** - 814 IPs from LV
-- **[`aggregated-md-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-md-only.txt)** - 1,116 IPs from MD
-- **[`aggregated-mo-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-mo-only.txt)** - 133 IPs from MO
-- **[`aggregated-mt-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-mt-only.txt)** - 306 IPs from MT
-- **[`aggregated-mx-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-mx-only.txt)** - 14,251 IPs from MX
-- **[`aggregated-my-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-my-only.txt)** - 5,976 IPs from MY
-- **[`aggregated-ng-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ng-only.txt)** - 1,226 IPs from NG
-- **[`aggregated-nl-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-nl-only.txt)** - 22,315 IPs from NL
-- **[`aggregated-no-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-no-only.txt)** - 840 IPs from NO
-- **[`aggregated-np-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-np-only.txt)** - 1,826 IPs from NP
-- **[`aggregated-nz-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-nz-only.txt)** - 541 IPs from NZ
-- **[`aggregated-ph-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ph-only.txt)** - 4,732 IPs from PH
-- **[`aggregated-pl-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-pl-only.txt)** - 10,317 IPs from PL
-- **[`aggregated-pt-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-pt-only.txt)** - 2,869 IPs from PT
-- **[`aggregated-qa-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-qa-only.txt)** - 1,277 IPs from QA
-- **[`aggregated-ro-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ro-only.txt)** - 2,092 IPs from RO
+- **[`aggregated-kz-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-kz-only.txt)** - 2,394 IPs from KZ
+- **[`aggregated-la-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-la-only.txt)** - 223 IPs from LA
+- **[`aggregated-li-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-li-only.txt)** - 32 IPs from LI
+- **[`aggregated-lt-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-lt-only.txt)** - 840 IPs from LT
+- **[`aggregated-lu-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-lu-only.txt)** - 255 IPs from LU
+- **[`aggregated-lv-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-lv-only.txt)** - 816 IPs from LV
+- **[`aggregated-md-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-md-only.txt)** - 1,107 IPs from MD
+- **[`aggregated-mo-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-mo-only.txt)** - 134 IPs from MO
+- **[`aggregated-mt-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-mt-only.txt)** - 300 IPs from MT
+- **[`aggregated-mx-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-mx-only.txt)** - 14,218 IPs from MX
+- **[`aggregated-my-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-my-only.txt)** - 5,978 IPs from MY
+- **[`aggregated-ng-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ng-only.txt)** - 1,371 IPs from NG
+- **[`aggregated-nl-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-nl-only.txt)** - 21,757 IPs from NL
+- **[`aggregated-no-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-no-only.txt)** - 793 IPs from NO
+- **[`aggregated-np-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-np-only.txt)** - 1,880 IPs from NP
+- **[`aggregated-nz-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-nz-only.txt)** - 554 IPs from NZ
+- **[`aggregated-ph-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ph-only.txt)** - 4,789 IPs from PH
+- **[`aggregated-pl-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-pl-only.txt)** - 10,126 IPs from PL
+- **[`aggregated-pt-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-pt-only.txt)** - 2,863 IPs from PT
+- **[`aggregated-qa-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-qa-only.txt)** - 1,260 IPs from QA
+- **[`aggregated-ro-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ro-only.txt)** - 1,947 IPs from RO
 - **[`aggregated-rs-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-rs-only.txt)** - 1,010 IPs from RS
-- **[`aggregated-sa-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-sa-only.txt)** - 2,786 IPs from SA
-- **[`aggregated-se-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-se-only.txt)** - 4,680 IPs from SE
-- **[`aggregated-sg-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-sg-only.txt)** - 30,319 IPs from SG
-- **[`aggregated-si-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-si-only.txt)** - 226 IPs from SI
-- **[`aggregated-sk-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-sk-only.txt)** - 500 IPs from SK
-- **[`aggregated-th-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-th-only.txt)** - 4,859 IPs from TH
+- **[`aggregated-sa-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-sa-only.txt)** - 2,707 IPs from SA
+- **[`aggregated-se-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-se-only.txt)** - 4,674 IPs from SE
+- **[`aggregated-sg-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-sg-only.txt)** - 30,013 IPs from SG
+- **[`aggregated-si-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-si-only.txt)** - 224 IPs from SI
+- **[`aggregated-sk-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-sk-only.txt)** - 499 IPs from SK
+- **[`aggregated-th-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-th-only.txt)** - 4,999 IPs from TH
 - **[`aggregated-tj-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-tj-only.txt)** - 236 IPs from TJ
-- **[`aggregated-tr-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-tr-only.txt)** - 8,840 IPs from TR
-- **[`aggregated-tw-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-tw-only.txt)** - 9,300 IPs from TW
-- **[`aggregated-ua-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ua-only.txt)** - 21,181 IPs from UA
-- **[`aggregated-ug-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ug-only.txt)** - 363 IPs from UG
-- **[`aggregated-us-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-us-only.txt)** - 258,526 IPs from US
+- **[`aggregated-tr-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-tr-only.txt)** - 8,570 IPs from TR
+- **[`aggregated-tw-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-tw-only.txt)** - 9,704 IPs from TW
+- **[`aggregated-ua-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ua-only.txt)** - 20,984 IPs from UA
+- **[`aggregated-ug-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-ug-only.txt)** - 373 IPs from UG
+- **[`aggregated-us-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-us-only.txt)** - 255,309 IPs from US
 - **[`aggregated-vg-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-vg-only.txt)** - 42 IPs from VG
-- **[`aggregated-vn-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-vn-only.txt)** - 10,968 IPs from VN
-- **[`aggregated-za-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-za-only.txt)** - 7,527 IPs from ZA
-- **[`aggregated-zm-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-zm-only.txt)** - 222 IPs from ZM
-- **[`aggregated-zw-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-zw-only.txt)** - 324 IPs from ZW
-- **[`aggregated-multi-82countries-combined.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-multi-82countries-combined.txt)** - 699,007 unique IPs (deduplicated across all countries)
+- **[`aggregated-vn-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-vn-only.txt)** - 11,401 IPs from VN
+- **[`aggregated-za-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-za-only.txt)** - 9,037 IPs from ZA
+- **[`aggregated-zm-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-zm-only.txt)** - 233 IPs from ZM
+- **[`aggregated-zw-only.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-zw-only.txt)** - 328 IPs from ZW
+- **[`aggregated-multi-82countries-combined.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/aggregated-multi-82countries-combined.txt)** - 696,826 unique IPs (deduplicated across all countries)
 - **[`geo_allow.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/geo_allow.txt)** - 135,814 ranges covering every configured country
 - **[`allow_ops.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/allow_ops.txt)** - Stripe webhook sender addresses
-- **[`bl_single.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/bl_single.txt)** - 664,932 single addresses from the combined file
-- **[`bl_range.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/bl_range.txt)** - 34,075 ranges from the combined file
+- **[`bl_single.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/bl_single.txt)** - 663,906 single addresses from the combined file
+- **[`bl_range.txt`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/bl_range.txt)** - 32,920 ranges from the combined file
 - **[`SHA256SUMS`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/SHA256SUMS)** - checksums of the four files above
 - **[`country-samples.tsv`](https://github.com/MarcusHoltz/ipblocklist-geofiltered-aggregator/releases/download/blocklists/country-samples.tsv)** - addresses the every-country check tested
 
